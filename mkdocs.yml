@@ -1,0 +1,13 @@
+site_name: Modulo Sum
+
+nav: 
+  - index.md
+  - tutorial.md
+  - explanation.md
+  - reference.md
+
+theme:
+  name: "material"
+
+plugins:
+  - mkdocstrings
